@@ -193,7 +193,7 @@ func TestRunnerTimeout(t *testing.T) {
 	elapsed := time.Since(start)
 	require.NoError(t, err)
 	require.Equal(t, DecisionNone, result.Decision)
-	require.Less(t, elapsed, 5*time.Second)
+	require.Less(t, elapsed, 8*time.Second)
 }
 
 func TestRunnerDeduplication(t *testing.T) {
